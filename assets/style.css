@@ -1,0 +1,93 @@
+/* Iroom · 하루링 웹사이트 — 시스템 글꼴, 앱과 같은 따뜻한 파스텔 */
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  color-scheme:light;
+  --bg:#FFF8EE; --bg2:#FDF1E1; --surface:#FFFFFF; --border:#F0E2CF;
+  --t1:#4A3428; --t2:#73594B; --t3:#8A6F60;
+  --acc:#5DBFA9; --acc-soft:#E2F4EF; --acc-text:#1F7264; --on-acc:#3A281E;
+  --coral:#C9493A; --pink:#FFE3EA; --yellow:#FFF0C7;
+  --shadow:0 6px 24px rgba(122,97,83,.10);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    color-scheme:dark;
+    --bg:#1B1714; --bg2:#231E1A; --surface:#2A241F; --border:#3A322B;
+    --t1:#F4EADF; --t2:#CDBCAD; --t3:#AE9C8C;
+    --acc:#5DBFA9; --acc-soft:#203A34; --acc-text:#8EDBC8; --on-acc:#1B1714;
+    --coral:#FF9D8F; --pink:#3A2A2E; --yellow:#3A3224;
+    --shadow:0 6px 24px rgba(0,0,0,.35);
+  }
+}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--t1);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;
+  line-height:1.65;font-size:16px;overflow-wrap:break-word}
+:lang(ko) body,body:lang(ko){word-break:keep-all;
+  font-family:system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",Roboto,"Segoe UI",sans-serif}
+:lang(ja) body,body:lang(ja){word-break:auto-phrase;line-break:strict;
+  font-family:system-ui,-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Noto Sans CJK JP","Yu Gothic UI","Yu Gothic",Meiryo,Roboto,"Segoe UI",sans-serif}
+:lang(ja) h1,:lang(ja) h2,:lang(ja) h3{font-feature-settings:"palt"}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--acc-text);text-underline-offset:2px}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:8px;background:var(--surface);padding:6px 10px;z-index:9}
+
+/* 머리 줄 */
+.top{border-bottom:1px solid var(--border);background:var(--bg)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--t1);text-decoration:none;font-weight:800;font-size:19px;letter-spacing:.01em}
+.langs{display:flex;gap:4px;list-style:none;margin:0;padding:0;font-size:14px}
+.langs a{display:block;padding:5px 10px;border-radius:999px;text-decoration:none;color:var(--t2);white-space:nowrap}
+.langs a[aria-current]{background:var(--acc-soft);color:var(--acc-text);font-weight:700}
+
+/* 첫 화면 (작업 26: 최소 노출 — 고양이·강아지와 앱 이름만) */
+.hero{padding:40px 0 24px;text-align:center}
+.hero .app{margin:0 0 10px}
+.hero .app strong{display:block;font-size:22px}
+.hero .app small{display:block;color:var(--t3);font-size:14px;font-weight:600}
+h1{font-size:clamp(26px,6vw,40px);line-height:1.25;margin:0 0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 22px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;background:var(--acc);color:var(--on-acc)}
+.btn.soon{background:var(--surface);color:var(--t2);border:1.5px dashed var(--border);cursor:default}
+.pals{display:flex;justify-content:center;align-items:flex-end;gap:8px;margin:0 0 18px}
+.pals img{width:min(42%,200px)}
+.note{color:var(--t3);font-size:14px;margin:10px 0 0}
+
+section{padding:28px 0}
+h2{font-size:clamp(22px,4vw,28px);line-height:1.3;margin:0 0 16px}
+section p{margin:0 0 8px}
+
+/* 문서(개인정보처리방침) */
+.doc{max-width:780px;padding-top:28px;padding-bottom:40px}
+.doc h1{font-size:clamp(24px,5vw,34px);margin-bottom:6px}
+.doc h2{font-size:21px;margin:30px 0 10px;padding-top:6px;border-top:1px solid var(--border)}
+.doc .meta{color:var(--t3);margin:0 0 18px}
+.doc ul{padding-left:1.2em}
+.doc li{margin:4px 0}
+.table{overflow-x:auto;margin:12px 0}
+.doc table{width:100%;border-collapse:collapse;font-size:15px;background:var(--surface);border-radius:12px;overflow:hidden}
+.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--border)}
+.doc th{background:var(--bg2);font-weight:700}
+.doc td:first-child{width:42%}
+.doc a{word-break:break-all}
+
+/* 사업자 정보 */
+.biz{margin:10px 0 0;display:grid;gap:2px;font-size:14px;color:var(--t2)}
+.biz div{display:flex;gap:8px;flex-wrap:wrap}
+.biz dt{font-weight:700}
+.biz dd{margin:0}
+[hidden]{display:none!important}
+
+/* 바닥 줄 */
+footer{border-top:1px solid var(--border);margin-top:20px;padding:24px 0 36px;color:var(--t2);font-size:14px}
+footer .links{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 6px;padding:0;list-style:none}
+footer p{margin:4px 0}
+
+@media (max-width:720px){
+  .hero{padding-top:28px}
+}
+@media (max-width:380px){
+  .doc td:first-child{width:auto}
+  .doc th,.doc td{padding:8px}
+}
