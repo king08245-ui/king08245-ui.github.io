@@ -2,7 +2,9 @@
 (function () {
   var S = window.SITE || {};
   var lang = document.documentElement.lang || 'ko';
-  function trim(v) { return typeof v === 'string' ? v.trim() : ''; }
+  // 값은 글자 하나 또는 언어별 { ko, en, ja } — 그 언어 값이 없으면 ko → en
+  function pick(v) { return v && typeof v === 'object' ? (v[lang] != null ? v[lang] : v.ko != null ? v.ko : v.en) : v; }
+  function trim(v) { v = pick(v); return typeof v === 'string' ? v.trim() : ''; }
 
   // 사업자 정보: 값이 있는 줄만 보이고, 하나도 없으면 묶음째 숨김
   var biz = S.biz || {};
