@@ -41,6 +41,7 @@
 <ul>
 <li>The App has no sign-up. It does not collect your name, email address, phone number or precise location.</li>
 <li><strong>Schedules, goals, routines, achievement records and settings you enter are stored only on your device.</strong> They are not sent to the Developer or anywhere else.</li>
+<li>If you turn on <strong>Show phone calendar events</strong> (off by default), the App <strong>only reads</strong> events from your phone&#39;s calendars (Google Calendar, etc.) <strong>on your device</strong>. Events are not copied into the App or sent to the Developer, the advertising tool or anywhere else.</li>
 <li>The App is free and shows a banner ad at the top of the screen. <strong>To show ads, Google's advertising tool (Google AdMob) collects the information in section 3 below and shares it with Google.</strong></li>
 <li>If you buy &quot;Remove ads&quot;, ads are no longer shown, and from then on the App does not request ads.</li>
 </ul>
@@ -52,8 +53,18 @@
 <tr><td>Completion records, achievement records</td><td>The App's record screens</td></tr>
 <tr><td>Settings (character, theme, language, alert sound, etc.)</td><td>App screens and notifications</td></tr>
 <tr><td>Whether &quot;Remove ads&quot; was purchased</td><td>So that ads are not shown again</td></tr>
+<tr><td>Done marks, colors and character poses you add to phone calendar events in the App (event number and date only; titles and times are not stored)</td><td>Keeping those marks when events are read again</td></tr>
 </tbody></table></div>
 <p>The Developer cannot see this information. It is deleted together with the App when you uninstall the App or clear the App's data in your device settings.</p>
+<h2>2-1. Phone calendar events (only if turned on)</h2>
+<ul>
+<li>The App asks for calendar read permission only when you turn on Settings &gt; &quot;Show phone calendar events&quot;, or choose &quot;Bring in Google Calendar events&quot; on the first start screen.</li>
+<li>What is read: the title, start and end time, all-day flag, calendar name and color of events in the calendars you choose. Attendees, locations and notes are not read.</li>
+<li>Where it is used: shown together on the App&#39;s schedule screens and home screen widget. It is not used for notifications, statistics or share images.</li>
+<li>The App <strong>does not write, change or delete</strong> calendar events (no write permission). To change an event, edit it in Google Calendar.</li>
+<li>Events are kept in device memory only while shown. The copy kept on the device for the home screen widget is excluded from Android Auto Backup.</li>
+<li>You can turn this off in Settings at any time, or remove the calendar permission in your device&#39;s Settings &gt; Apps &gt; Haruring &gt; Permissions. After that, the App no longer reads calendar events.</li>
+</ul>
 <h2>3. Information collected for ads (Google AdMob)</h2>
 <p>The App uses the Google Mobile Ads SDK. According to Google, this SDK automatically collects the following information and shares it with Google for advertising, analytics and fraud prevention.</p>
 <div class="table"><table>
@@ -67,6 +78,7 @@
 <ul>
 <li>This information is encrypted in transit.</li>
 <li>The contents of the schedules you enter are not passed to the advertising tool.</li>
+<li>Phone calendar events are not passed to the advertising tool either.</li>
 <li>How Google handles information: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">https://policies.google.com/technologies/partner-sites</a></li>
 <li><strong>Turning off personalized ads:</strong> In your device's Settings &gt; Google &gt; Ads, you can delete your advertising ID or turn off personalized ads.</li>
 <li><strong>European Economic Area, the UK, Switzerland, etc.:</strong> A consent form appears when you first open the App, and ads are requested only within the scope you consented to. You can choose again at any time in the App's Settings &gt; &quot;Ad privacy settings&quot;.</li>
@@ -87,11 +99,13 @@
 <tr><td>Internet and network state</td><td>Used only for ads and payment. The App works fully without the internet</td></tr>
 <tr><td>Advertising ID</td><td>Providing ads (section 3)</td></tr>
 <tr><td>Billing</td><td>Purchasing &quot;Remove ads&quot; (section 4)</td></tr>
+<tr><td>Read calendar (READ_<wbr>CALENDAR)</td><td>Showing phone calendar events (section 2-1, only if turned on)</td></tr>
 </tbody></table></div>
-<p>The App does not use location, contacts, camera, microphone or photo permissions.</p>
+<p>The App does not use location, contacts, camera, microphone or photo permissions, or calendar write permission.</p>
 <h2>6. Retention and deletion</h2>
 <ul>
 <li>Information on your device: You can delete it with the App's Settings &gt; &quot;Start over&quot;, or by uninstalling the App.</li>
+<li>Phone calendar events are not stored by the App. Done marks and colors you added are deleted when the original event is deleted from the calendar, and cleaned up after 90 days.</li>
 <li>Files you create with &quot;Export backup file&quot; and images you export with &quot;Share&quot; are saved where you choose, and you are responsible for managing them after that.</li>
 <li>Information collected by the advertising tool is retained according to Google's policies. The Developer does not receive this information in a form that identifies individuals.</li>
 </ul>

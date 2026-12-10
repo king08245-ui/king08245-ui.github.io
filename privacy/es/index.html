@@ -41,6 +41,7 @@
 <ul>
 <li>La App no requiere registro. No recopila tu nombre, correo electrónico, número de teléfono ni tu ubicación precisa.</li>
 <li><strong>Los planes, metas, rutinas, registros de logros y ajustes que introduces se guardan solo en tu dispositivo.</strong> No se envían al Desarrollador ni a ningún otro lugar.</li>
+<li>Si activas <strong>Ver eventos del calendario</strong> (desactivado por defecto), la App <strong>solo lee en tu dispositivo</strong> los eventos de los calendarios del teléfono (Google Calendar, etc.). Los eventos no se copian en la App ni se envían al Desarrollador, a la herramienta publicitaria ni a ningún otro lugar.</li>
 <li>La App es gratuita y muestra un anuncio de banner en la parte superior de la pantalla. <strong>Para mostrar anuncios, la herramienta publicitaria de Google (Google AdMob) recopila la información de la sección 3 y la comparte con Google.</strong></li>
 <li>Si compras «Quitar anuncios», los anuncios dejan de mostrarse y, desde ese momento, la App no solicita anuncios.</li>
 </ul>
@@ -52,8 +53,18 @@
 <tr><td>Registros de planes hechos y de logros</td><td>Las pantallas de registros de la App</td></tr>
 <tr><td>Ajustes (personaje, tema, idioma, sonido de aviso, etc.)</td><td>Las pantallas y notificaciones de la App</td></tr>
 <tr><td>Si se compró «Quitar anuncios»</td><td>Que los anuncios no vuelvan a mostrarse</td></tr>
+<tr><td>Marcas de hecho, colores y poses del personaje que añades en la App a eventos del calendario (solo número de evento y fecha; no se guardan títulos ni horas)</td><td>Mantener esas marcas al volver a leer los eventos</td></tr>
 </tbody></table></div>
 <p>El Desarrollador no puede ver esta información. Se borra junto con la App cuando la desinstalas o borras los datos de la App en los ajustes del dispositivo.</p>
+<h2>2-1. Eventos del calendario del teléfono (solo si lo activas)</h2>
+<ul>
+<li>La App pide el permiso de lectura del calendario solo cuando activas Ajustes &gt; «Ver eventos del calendario» o eliges «Traer eventos de Google Calendar» en la primera pantalla de inicio.</li>
+<li>Qué se lee: título, hora de inicio y fin, si es de todo el día, y nombre y color del calendario de los eventos de los calendarios que elijas. No se leen invitados, lugares ni notas.</li>
+<li>Para qué se usa: mostrarlos junto a tus planes en las pantallas de la App y en el widget de la pantalla de inicio. No se usan en avisos, estadísticas ni imágenes para compartir.</li>
+<li>La App <strong>no escribe, cambia ni borra</strong> eventos del calendario (no tiene permiso de escritura). Para cambiar un evento, edítalo en Google Calendar.</li>
+<li>Los eventos se guardan en la memoria del dispositivo solo mientras se muestran. La copia que se guarda en el dispositivo para el widget queda excluida de la copia de seguridad automática de Android.</li>
+<li>Puedes desactivarlo en Ajustes cuando quieras o quitar el permiso de calendario en Ajustes del dispositivo &gt; Aplicaciones &gt; Haruring &gt; Permisos. Después, la App ya no lee eventos del calendario.</li>
+</ul>
 <h2>3. Información recopilada para los anuncios (Google AdMob)</h2>
 <p>La App usa el SDK de Google Mobile Ads. Según Google, este SDK recopila automáticamente la siguiente información y la comparte con Google para publicidad, análisis y prevención de fraude.</p>
 <div class="table"><table>
@@ -67,6 +78,7 @@
 <ul>
 <li>Esta información se cifra durante la transmisión.</li>
 <li>El contenido de los planes que introduces no se pasa a la herramienta publicitaria.</li>
+<li>Los eventos del calendario del teléfono tampoco se pasan a la herramienta publicitaria.</li>
 <li>Cómo gestiona Google la información: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">https://policies.google.com/technologies/partner-sites</a></li>
 <li><strong>Desactivar los anuncios personalizados:</strong> En Ajustes &gt; Google &gt; Anuncios de tu dispositivo puedes borrar tu ID de publicidad o desactivar los anuncios personalizados.</li>
 <li><strong>Espacio Económico Europeo, Reino Unido, Suiza, etc.:</strong> La primera vez que abres la App aparece un formulario de consentimiento, y los anuncios solo se solicitan dentro de lo que aceptaste. Puedes volver a elegir en cualquier momento en Ajustes de la App &gt; «Privacidad de anuncios».</li>
@@ -87,11 +99,13 @@
 <tr><td>Internet y estado de la red</td><td>Se usa solo para anuncios y pagos. La App funciona por completo sin internet</td></tr>
 <tr><td>ID de publicidad</td><td>Mostrar anuncios (sección 3)</td></tr>
 <tr><td>Facturación</td><td>Comprar «Quitar anuncios» (sección 4)</td></tr>
+<tr><td>Leer el calendario (READ_<wbr>CALENDAR)</td><td>Ver eventos del calendario del teléfono (sección 2-1, solo si lo activas)</td></tr>
 </tbody></table></div>
-<p>La App no usa permisos de ubicación, contactos, cámara, micrófono ni fotos.</p>
+<p>La App no usa permisos de ubicación, contactos, cámara, micrófono ni fotos, ni el permiso de escritura del calendario.</p>
 <h2>6. Conservación y eliminación</h2>
 <ul>
 <li>Información en tu dispositivo: puedes borrarla con Ajustes de la App &gt; «Empezar de nuevo» o desinstalando la App.</li>
+<li>La App no guarda los eventos del calendario del teléfono. Las marcas de hecho y colores que añadiste se borran cuando el evento original se borra del calendario, y se limpian pasados 90 días.</li>
 <li>Los archivos que creas con «Exportar copia de seguridad» y las imágenes que exportas con «Compartir» se guardan donde tú elijas, y desde ese momento eres responsable de gestionarlos.</li>
 <li>La información recopilada por la herramienta publicitaria se conserva según las políticas de Google. El Desarrollador no recibe esta información de forma que identifique a personas.</li>
 </ul>
